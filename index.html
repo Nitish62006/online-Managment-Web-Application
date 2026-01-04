@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="quiz-container">
+    <h1>📝 Online Quiz</h1>
+
+    <div id="startBox">
+        <button onclick="startQuiz()">Start Quiz</button>
+    </div>
+
+    <div id="quizBox" class="hide">
+        <h3 id="question"></h3>
+        <ul id="options"></ul>
+        <button onclick="nextQuestion()">Next</button>
+    </div>
+
+    <div id="scoreBox" class="hide"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
